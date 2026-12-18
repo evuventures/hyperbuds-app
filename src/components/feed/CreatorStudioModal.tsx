@@ -1579,7 +1579,7 @@ export function CreatorStudioModal({
                 <button
                   type="button"
                   onClick={() => {
-                    const postUrl = `${typeof window !== 'undefined' ? window.location.origin : 'https://app.hyperbuds.cloud'}/post/${encodeURIComponent(publishedPost._id)}`;
+                    const postUrl = `${typeof window !== 'undefined' ? window.location.origin : 'https://app.hyperbuds.com'}/post/${encodeURIComponent(publishedPost._id)}`;
                     void navigator.clipboard?.writeText(postUrl);
                     setCopiedShareKit('link');
                     setTimeout(() => setCopiedShareKit(null), 1800);
@@ -1593,7 +1593,7 @@ export function CreatorStudioModal({
                 <a
                   href={`https://twitter.com/intent/tweet?text=${encodeURIComponent(
                     `${(publishedPost.body || 'Check out my new post on HyperBuds!').slice(0, 200)}`,
-                  )}&url=${encodeURIComponent(`https://app.hyperbuds.cloud/post/${publishedPost._id}`)}`}
+                  )}&url=${encodeURIComponent(`https://app.hyperbuds.com/post/${publishedPost._id}`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-3 py-2.5 text-xs font-semibold text-white hover:bg-slate-800 dark:bg-white dark:text-slate-900"
@@ -1603,7 +1603,7 @@ export function CreatorStudioModal({
 
                 <a
                   href={`https://wa.me/?text=${encodeURIComponent(
-                    `${(publishedPost.body || 'Check out my new post on HyperBuds!').slice(0, 160)} https://app.hyperbuds.cloud/post/${publishedPost._id}`,
+                    `${(publishedPost.body || 'Check out my new post on HyperBuds!').slice(0, 160)} https://app.hyperbuds.com/post/${publishedPost._id}`,
                   )}`}
                   target="_blank"
                   rel="noopener noreferrer"

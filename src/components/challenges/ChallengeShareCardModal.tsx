@@ -128,7 +128,7 @@ export function ChallengeShareCardModal({ game, onClose }: ChallengeShareCardMod
   const shareUrl =
     typeof window !== 'undefined' && game
       ? `${window.location.origin}/challenges${game.username ? `?ref=${encodeURIComponent(game.username)}` : ''}`
-      : 'https://app.hyperbuds.cloud/challenges';
+      : 'https://app.hyperbuds.com/challenges';
 
   useEffect(() => {
     if (!game) return;
@@ -472,7 +472,7 @@ export function ChallengeShareCardModal({ game, onClose }: ChallengeShareCardMod
       ctx.fillText('Play today’s challenge on HyperBuds', W / 2, cardY + cardH + 108);
       ctx.fillStyle = '#ffffff';
       ctx.font = '800 32px system-ui, -apple-system, sans-serif';
-      ctx.fillText('app.hyperbuds.cloud/challenges', W / 2, cardY + cardH + 156);
+      ctx.fillText('app.hyperbuds.com/challenges', W / 2, cardY + cardH + 156);
       ctx.textAlign = 'left';
 
       setDataUrl(canvas.toDataURL('image/png'));

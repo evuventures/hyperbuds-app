@@ -1355,7 +1355,7 @@ export default function SocialFeedStream({
     const origin =
       typeof window !== 'undefined' && window.location?.origin
         ? window.location.origin
-        : 'https://app.hyperbuds.cloud';
+        : 'https://app.hyperbuds.com';
     return `${origin}/post/${encodeURIComponent(postId)}`;
   };
 

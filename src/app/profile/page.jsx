@@ -33,12 +33,12 @@ export default function ProfilePage() {
         data.profile.profileUrl =
           typeof window !== "undefined"
             ? `${window.location.origin}/profile/@${data.profile.username}`
-            : `https://app.hyperbuds.cloud/profile/@${data.profile.username}`;
+            : `https://app.hyperbuds.com/profile/@${data.profile.username}`;
       } else if (data) {
         data.profileUrl =
           typeof window !== "undefined"
             ? `${window.location.origin}/profile/@${data.username}`
-            : `https://app.hyperbuds.cloud/profile/@${data.username}`;
+            : `https://app.hyperbuds.com/profile/@${data.username}`;
       }
 
       setUser(data);

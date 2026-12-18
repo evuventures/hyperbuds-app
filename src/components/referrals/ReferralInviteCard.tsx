@@ -51,7 +51,7 @@ export function ReferralInviteCard({ compact = false }: { compact?: boolean }) {
           referralCode: String(res.data.referralCode),
           referralLink:
             String(res.data.referralLink || '') ||
-            `${typeof window !== 'undefined' ? window.location.origin : 'https://app.hyperbuds.cloud'}/auth/signup?ref=${encodeURIComponent(String(res.data.referralCode))}`,
+            `${typeof window !== 'undefined' ? window.location.origin : 'https://app.hyperbuds.com'}/auth/signup?ref=${encodeURIComponent(String(res.data.referralCode))}`,
           totalRewarded: Number(res.data.totalRewarded ?? 0),
           totalCreditsEarned: Number(res.data.totalCreditsEarned ?? 0),
           viewerRank: typeof res.data.viewerRank === 'number' ? res.data.viewerRank : null,

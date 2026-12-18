@@ -155,7 +155,7 @@ export default function ProfileByUsernamePage() {
       profileUrl:
         typeof window !== 'undefined'
           ? `${window.location.origin}/profile/@${profile.username}`
-          : `https://app.hyperbuds.cloud/profile/@${profile.username}`,
+          : `https://app.hyperbuds.com/profile/@${profile.username}`,
     },
   };
 

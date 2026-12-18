@@ -107,7 +107,7 @@ export default function PushNotificationControl({ compact = false }: PushNotific
             {state === 'subscribed'
               ? 'Likes, comments, follows, messages, and live streams wake this device via Web Push.'
               : state === 'denied'
-                ? 'Re-enable notifications in your browser site settings for app.hyperbuds.cloud.'
+                ? 'Re-enable notifications in your browser site settings for app.hyperbuds.com.'
                 : 'Enable Web Push on this device for instant closed-browser and PWA notifications.'}
           </p>
         </div>

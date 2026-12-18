@@ -240,7 +240,7 @@ export default function BrandChallengeAnalyticsPage() {
 
   const handleShareCampaign = async () => {
     const shareUrl =
-      typeof window !== 'undefined' ? `${window.location.origin}/challenges` : 'https://app.hyperbuds.cloud/challenges';
+      typeof window !== 'undefined' ? `${window.location.origin}/challenges` : 'https://app.hyperbuds.com/challenges';
     const text = `Join the #${data?.challenge?.hashtag || 'HyperBuds'} Brand Challenge by ${
       data?.challenge?.brandName || 'our brand'
     } on HyperBuds! ${shareUrl}`;

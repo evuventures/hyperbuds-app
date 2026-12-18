@@ -159,7 +159,7 @@ export function useAuth() {
     const currentPath = typeof window !== "undefined" ? window.location.pathname : "/dashboard";
     sessionStorage.setItem("authRedirect", currentPath);
 
-    const baseUrl = typeof window !== "undefined" ? window.location.origin : "https://app.hyperbuds.cloud";
+    const baseUrl = typeof window !== "undefined" ? window.location.origin : "https://app.hyperbuds.com";
     let clientId = process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID || "";
     let redirectUri = process.env.NEXT_PUBLIC_GOOGLE_REDIRECT_URI || `${baseUrl}/auth/google-callback`;
 

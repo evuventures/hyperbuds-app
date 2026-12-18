@@ -2377,7 +2377,7 @@ export default function StreamingRoomPage() {
                     <div className="flex min-w-0 items-center gap-2">
                       <Link2 className="h-3.5 w-3.5 shrink-0 text-purple-400" />
                       <span className="truncate font-mono text-[11px] text-zinc-300">
-                        hyperbuds.cloud/streaming/room/{streamId?.slice(0, 10)}…
+                        hyperbuds.com/streaming/room/{streamId?.slice(0, 10)}…
                       </span>
                     </div>
                     <button
